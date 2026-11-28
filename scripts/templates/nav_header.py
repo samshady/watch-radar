@@ -291,7 +291,7 @@ NAV_HEADER_HTML = """
           </button>
 
           <div style="font-family: var(--font-mono); font-size: 0.8rem; color: var(--ctp-subtext1);">
-            Showing <span id="visible-count" style="font-weight: 700; color: #fff;">36</span> of <span id="total-count">36</span> horological picks
+            Showing <span id="visible-count" style="font-weight: 700; color: #fff;">42</span> of <span id="total-count">42</span> horological picks
           </div>
         </div>
       </div>

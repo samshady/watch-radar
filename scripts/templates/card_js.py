@@ -331,7 +331,7 @@ CARD_JS = """
       }
 
       watchGrid.innerHTML = filtered.map(w => {
-        const isCasio = (w.brand || '').toLowerCase().includes('casio');
+        const isCasio = ['casio', 'timex', 'lorus', 'swatch', 'citizen', 'skagen'].some(b => (w.brand || '').toLowerCase().includes(b));
 
         let displayPrice = w.choice_price_eur;
         let priceLabel = 'Ali Choice';

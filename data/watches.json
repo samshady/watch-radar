@@ -1517,5 +1517,251 @@
     "buy_url_alt": "https://www.amazon.de/s?k=Casio+SGW-100-1VEF",
     "jomw_video_url": "https://www.youtube.com/results?search_query=Casio+SGW-100+review",
     "lume_image": "assets/images/casio-sgw100-compass-lume.jpg"
+  },
+  {
+    "id": "lorus-lumibrite-field-rj655ax9",
+    "brand": "Lorus",
+    "model": "Lumibrite Field RJ655AX9 (Seiko Group)",
+    "archetype": "Field / Full-Lume",
+    "complications": [
+      "Day-Date"
+    ],
+    "movement": "Seiko Watch Corp. VJ33 Japanese Quartz",
+    "case_diameter_mm": 37.0,
+    "lug_to_lug_mm": 43.0,
+    "thickness_mm": 8.0,
+    "lug_width_mm": 18.0,
+    "crystal": "Hardened mineral glass crystal",
+    "bezel": "Brushed stainless steel fixed field bezel",
+    "water_resistance_m": 100,
+    "endlinks": "Woven black military nylon field strap",
+    "clasp": "Brushed stainless steel pin buckle",
+    "lume": "Full-dial Seiko Lumibrite green radioactive glow",
+    "street_price_eur": 59.0,
+    "choice_price_eur": 54.0,
+    "singles_day_price_eur": 49.0,
+    "wrist_fit_tier": "Exceptional (< 46.5 mm L2L)",
+    "wrist_notes": "Ultra-compact 37 mm case, 43.0 mm lug-to-lug, and wafer-slim 8.0 mm height fit small wrists like a vintage military issue piece.",
+    "pros": [
+      "Official Seiko Watch Corp. sub-brand delivering 100 m water resistance and Seiko quartz reliability under 60 euros",
+      "Entire dial is coated in Seiko Lumibrite for dazzling full-face nighttime legibility",
+      "Slim 8.0 mm solid stainless steel case with screw caseback and Day-Date window"
+    ],
+    "cons": [
+      "Stock nylon field strap is stiff out of the box and breaks in after a week",
+      "Mineral crystal lacks the scratch resistance of synthetic sapphire"
+    ],
+    "jomw_quote": "Seiko Watch Corp heritage, 100m water resistance, 8mm thin steel case, and a full-dial Lumibrite torch for under sixty euros.",
+    "jomw_spec_score": 9.4,
+    "image": "assets/images/lorus-lumibrite-field-rj655ax9.jpg",
+    "buy_url_aliexpress": "https://www.amazon.de/s?k=Lorus+RJ655AX9",
+    "buy_url_alt": "https://www.amazon.de/s?k=Lorus+RJ655AX9",
+    "jomw_video_url": "https://www.youtube.com/results?search_query=Lorus+Lumibrite+RJ655AX9+review",
+    "lume_image": "assets/images/lorus-lumibrite-field-rj655ax9-lume.jpg"
+  },
+  {
+    "id": "timex-weekender-38mm",
+    "brand": "Timex",
+    "model": "Weekender 38mm Indiglo Classic (T2N647)",
+    "archetype": "Field / Everyday GADA",
+    "complications": [
+      "Time-Only"
+    ],
+    "movement": "Timex Analog Quartz with Indiglo",
+    "case_diameter_mm": 38.0,
+    "lug_to_lug_mm": 45.6,
+    "thickness_mm": 8.9,
+    "lug_width_mm": 20.0,
+    "crystal": "Flat mineral glass crystal",
+    "bezel": "Polished silver-tone brass round bezel",
+    "water_resistance_m": 30,
+    "endlinks": "Slip-through 20 mm woven nylon NATO strap",
+    "clasp": "Polished steel tang buckle",
+    "lume": "Full-dial Timex Indiglo cyan-aqua electroluminescent backlight",
+    "street_price_eur": 59.0,
+    "choice_price_eur": 52.0,
+    "singles_day_price_eur": 45.0,
+    "wrist_fit_tier": "Exceptional (< 46.5 mm L2L)",
+    "wrist_notes": "Balanced 38 mm diameter and 45.6 mm lug span make it the ultimate universal strap monster on 20 mm NATOs.",
+    "pros": [
+      "Iconic gateway watch with push-crown Indiglo backlighting the entire dial in crisp turquoise",
+      "Effortless 20 mm slip-through lugs let you swap NATO and leather straps in five seconds",
+      "Clean military 12/24-hour Arabic dial with signature red seconds hand"
+    ],
+    "cons": [
+      "Notoriously audible quartz tick in a quiet bedroom at night",
+      "Plated brass case and 30 m splash resistance are strictly for dry everyday wear"
+    ],
+    "jomw_quote": "Every watch collector remembers their first Timex Weekender. Indiglo glow, endless NATO straps, and pure Americana charm.",
+    "jomw_spec_score": 8.9,
+    "image": "assets/images/timex-weekender-38mm.jpg",
+    "buy_url_aliexpress": "https://www.amazon.de/s?k=Timex+Weekender+38mm+T2N647",
+    "buy_url_alt": "https://www.amazon.de/s?k=Timex+Weekender+38mm+T2N647",
+    "jomw_video_url": "https://www.youtube.com/results?search_query=Timex+Weekender+38mm+review",
+    "lume_image": "assets/images/timex-weekender-38mm-lume.jpg"
+  },
+  {
+    "id": "timex-expedition-scout-36mm",
+    "brand": "Timex",
+    "model": "Expedition Scout 36mm Field (TW4B13800)",
+    "archetype": "Field / Tool",
+    "complications": [
+      "Date"
+    ],
+    "movement": "Timex Analog Quartz Date with Indiglo",
+    "case_diameter_mm": 36.0,
+    "lug_to_lug_mm": 43.5,
+    "thickness_mm": 9.0,
+    "lug_width_mm": 18.0,
+    "crystal": "Flat mineral glass crystal",
+    "bezel": "Bead-blasted matte silver-tone brass field case",
+    "water_resistance_m": 50,
+    "endlinks": "18 mm woven outdoor fabric strap",
+    "clasp": "Matte steel pin buckle",
+    "lume": "Full-dial Timex Indiglo backlight plus luminous syringe hands",
+    "street_price_eur": 55.0,
+    "choice_price_eur": 49.0,
+    "singles_day_price_eur": 44.0,
+    "wrist_fit_tier": "Exceptional (< 46.5 mm L2L)",
+    "wrist_notes": "The 36 mm Scout fixes the chunky 40 mm version's overhang, sitting flat and tailored at ~43.5 mm lug-to-lug.",
+    "pros": [
+      "True vintage 36 mm field watch sizing tailored for smaller wrists",
+      "Upgraded 50 m water resistance, date window, and both Indiglo backlight and lumed hands",
+      "Warm cream dial with crisp black Arabic numerals and arrow-tip seconds hand"
+    ],
+    "cons": [
+      "Signature Timex ticking volume is still audible on a silent nightstand",
+      "Coated brass case rather than solid stainless steel"
+    ],
+    "jomw_quote": "Skip the bulky 40mm Scout and grab the 36mm. Cream dial, Indiglo, 50m WR, and vintage field proportions under sixty euros.",
+    "jomw_spec_score": 9.1,
+    "image": "assets/images/timex-expedition-scout-36mm.jpg",
+    "buy_url_aliexpress": "https://www.amazon.de/s?k=Timex+Expedition+Scout+36mm",
+    "buy_url_alt": "https://www.amazon.de/s?k=Timex+Expedition+Scout+36mm",
+    "jomw_video_url": "https://www.youtube.com/results?search_query=Timex+Expedition+Scout+36mm+review",
+    "lume_image": "assets/images/timex-expedition-scout-36mm-lume.jpg"
+  },
+  {
+    "id": "swatch-once-again-gb743",
+    "brand": "Swatch",
+    "model": "Once Again Gent 34mm (GB743)",
+    "archetype": "Dress / Swiss Minimalist",
+    "complications": [
+      "Day-Date"
+    ],
+    "movement": "Swiss ETA Quartz Day-Date",
+    "case_diameter_mm": 34.0,
+    "lug_to_lug_mm": 39.2,
+    "thickness_mm": 8.75,
+    "lug_width_mm": 17.0,
+    "crystal": "Bio-sourced acrylic crystal",
+    "bezel": "Matte black bio-sourced polymer monobloc case",
+    "water_resistance_m": 30,
+    "endlinks": "Integrated notched matte black silicone strap",
+    "clasp": "Matte black polymer pin buckle",
+    "lume": "Non-lumed high-contrast Bauhaus white dial",
+    "street_price_eur": 68.0,
+    "choice_price_eur": 62.0,
+    "singles_day_price_eur": 57.0,
+    "wrist_fit_tier": "Exceptional (< 46.5 mm L2L)",
+    "wrist_notes": "Feathery 20 gram build at 34 mm width and 39.2 mm lug-to-lug disappears completely on slender wrists.",
+    "pros": [
+      "Authentic Swiss-made design icon worn by Pope Francis and celebrated in Bauhaus design circles",
+      "Ultra-legible stark black-on-white typography with bilingual Day-Date complication",
+      "Featherweight 34 mm profile slips effortlessly under any sleeve"
+    ],
+    "cons": [
+      "Loud Swiss quartz tick and sealed monobloc case cannot be opened for movement servicing",
+      "Proprietary 17 mm notched Swatch lugs restrict aftermarket strap swaps"
+    ],
+    "jomw_quote": "Swiss-made, thirty-four millimetres of pure Bauhaus legibility, Day-Date complication, and iconic horological history under seventy euros.",
+    "jomw_spec_score": 8.8,
+    "image": "assets/images/swatch-once-again-gb743.jpg",
+    "buy_url_aliexpress": "https://www.amazon.de/s?k=Swatch+Once+Again+GB743",
+    "buy_url_alt": "https://www.amazon.de/s?k=Swatch+Once+Again+GB743",
+    "jomw_video_url": "https://www.youtube.com/results?search_query=Swatch+Once+Again+GB743+review",
+    "lume_image": "assets/images/swatch-once-again-gb743-lume.jpg"
+  },
+  {
+    "id": "citizen-quartz-bi5000",
+    "brand": "Citizen",
+    "model": "Classic Dress Quartz 39mm (BI5000-01A)",
+    "archetype": "Dress / Heritage",
+    "complications": [
+      "Date"
+    ],
+    "movement": "Citizen Caliber G111 Japanese Quartz",
+    "case_diameter_mm": 39.0,
+    "lug_to_lug_mm": 45.5,
+    "thickness_mm": 8.5,
+    "lug_width_mm": 20.0,
+    "crystal": "Flat mineral glass crystal",
+    "bezel": "Polished 316L stainless steel slim bezel",
+    "water_resistance_m": 50,
+    "endlinks": "20 mm black embossed leather dress strap",
+    "clasp": "Signed stainless steel tang buckle",
+    "lume": "Subtle green luminous inlays on baton hands",
+    "street_price_eur": 89.0,
+    "choice_price_eur": 84.0,
+    "singles_day_price_eur": 79.0,
+    "wrist_fit_tier": "Exceptional (< 46.5 mm L2L)",
+    "wrist_notes": "Refined 39 mm diameter, 45.5 mm lug span, and razor-thin 8.5 mm steel case wear cleanly on 15.5 cm wrists and up.",
+    "pros": [
+      "Genuine Japanese Citizen solid stainless steel dress watch under 90 euros",
+      "Refined sunburst silver-white dial with crisp baton indices and framed 3 o'clock date",
+      "Practical 50 m water resistance and slim 8.5 mm dress-cuff profile"
+    ],
+    "cons": [
+      "Standard battery quartz rather than Citizen Eco-Drive solar (Eco-Drive starts around 125 euros)",
+      "Stock embossed leather strap is firm until broken in"
+    ],
+    "jomw_quote": "If you want a reputable Japanese steel dress watch with 50m WR and crisp sunburst finishing under ninety euros, the Citizen BI5000 nails the brief.",
+    "jomw_spec_score": 8.9,
+    "image": "assets/images/citizen-quartz-bi5000.jpg",
+    "buy_url_aliexpress": "https://www.amazon.de/s?k=Citizen+BI5000-01A",
+    "buy_url_alt": "https://www.amazon.de/s?k=Citizen+BI5000-01A",
+    "jomw_video_url": "https://www.youtube.com/results?search_query=Citizen+BI5000+watch+review",
+    "lume_image": "assets/images/citizen-quartz-bi5000-lume.jpg"
+  },
+  {
+    "id": "skagen-signatur-skw6578",
+    "brand": "Skagen",
+    "model": "Signatur Ultra-Slim 40mm (SKW6578)",
+    "archetype": "Dress / Minimalist",
+    "complications": [
+      "Time-Only"
+    ],
+    "movement": "Japanese 3-Hand Slim Quartz",
+    "case_diameter_mm": 40.0,
+    "lug_to_lug_mm": 46.0,
+    "thickness_mm": 7.5,
+    "lug_width_mm": 20.0,
+    "crystal": "Flat mineral glass crystal",
+    "bezel": "Thin polished stainless steel Danish minimalist case",
+    "water_resistance_m": 30,
+    "endlinks": "20 mm quick-release smooth brown leather strap",
+    "clasp": "Brushed stainless steel pin buckle",
+    "lume": "Non-lumed slate grey sunray minimalist dial",
+    "street_price_eur": 82.0,
+    "choice_price_eur": 78.0,
+    "singles_day_price_eur": 74.0,
+    "wrist_fit_tier": "Exceptional (< 46.5 mm L2L)",
+    "wrist_notes": "Wire-thin straight lugs keep the lug-to-lug at 46.0 mm while the 7.5 mm wafer-thin profile hugs flat wrists seamlessly.",
+    "pros": [
+      "Ultra-thin 7.5 mm Scandinavian minimalist profile glides effortlessly under tailored cuffs",
+      "Rich charcoal sunray dial with crisp linear indices paired with warm tan quick-release leather",
+      "Standard 20 mm quick-release spring bars make strap changes effortless"
+    ],
+    "cons": [
+      "30 m splash resistance and thin mineral crystal require careful daily handling",
+      "Design-led fashion heritage rather than rugged tool-watch engineering"
+    ],
+    "jomw_quote": "Clean Danish minimalism at 7.5mm thin with a gorgeous charcoal sunray dial for around eighty euros on Amazon Prime.",
+    "jomw_spec_score": 8.6,
+    "image": "assets/images/skagen-signatur-skw6578.jpg",
+    "buy_url_aliexpress": "https://www.amazon.de/s?k=Skagen+Signatur+SKW6578",
+    "buy_url_alt": "https://www.amazon.de/s?k=Skagen+Signatur+SKW6578",
+    "jomw_video_url": "https://www.youtube.com/results?search_query=Skagen+Signatur+watch+review",
+    "lume_image": "assets/images/skagen-signatur-skw6578-lume.jpg"
   }
 ]
