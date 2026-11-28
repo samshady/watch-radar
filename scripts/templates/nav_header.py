@@ -213,6 +213,7 @@ NAV_HEADER_HTML = """
           <select id="archetype-filter" style="width: 100%; min-height: 44px; background: var(--ctp-crust); border: 1px solid var(--ctp-surface1); border-radius: var(--radius-md); padding: 0.65rem 0.85rem; color: var(--ctp-text); font-family: var(--font-body); font-size: 0.9rem; box-sizing: border-box;">
             <option value="all">All Archetypes</option>
             <option value="Diver">Diver / Tool Watch</option>
+            <option value="GMT">GMT / Travel</option>
             <option value="Dress">Dress / Clean Dial</option>
             <option value="Aviation">Aviation / Pilot</option>
             <option value="Field">Field / Explorer</option>
@@ -222,16 +223,37 @@ NAV_HEADER_HTML = """
           </select>
         </div>
 
+        <!-- Complication -->
+        <div>
+          <label for="complication-filter" style="display: block; font-family: var(--font-mono); font-size: 0.75rem; color: var(--ctp-subtext0); margin-bottom: 0.35rem; text-transform: uppercase;">Complication</label>
+          <select id="complication-filter" style="width: 100%; min-height: 44px; background: var(--ctp-crust); border: 1px solid var(--ctp-surface1); border-radius: var(--radius-md); padding: 0.65rem 0.85rem; color: var(--ctp-text); font-family: var(--font-body); font-size: 0.9rem; box-sizing: border-box;">
+            <option value="all">All Complications</option>
+            <option value="GMT">GMT / Dual Time</option>
+            <option value="Chronograph">Chronograph / Stopwatch</option>
+            <option value="Power Reserve">Power Reserve Indicator</option>
+            <option value="Moonphase">Moonphase (Lunar Disc)</option>
+            <option value="World Time">World Time / Multi-Zone</option>
+            <option value="Perpetual Calendar">Perpetual Calendar &amp; Atomic</option>
+            <option value="Open Heart">Open Heart / Escapement</option>
+            <option value="Compass">Compass &amp; Twin Sensor</option>
+            <option value="Date">Date / Day-Date</option>
+            <option value="Time-Only">Time-Only (Clean 3-Hander)</option>
+          </select>
+        </div>
+
         <!-- Movement -->
         <div>
           <label for="movement-filter" style="display: block; font-family: var(--font-mono); font-size: 0.75rem; color: var(--ctp-subtext0); margin-bottom: 0.35rem; text-transform: uppercase;">Movement / Caliber</label>
           <select id="movement-filter" style="width: 100%; min-height: 44px; background: var(--ctp-crust); border: 1px solid var(--ctp-surface1); border-radius: var(--radius-md); padding: 0.65rem 0.85rem; color: var(--ctp-text); font-family: var(--font-body); font-size: 0.9rem; box-sizing: border-box;">
             <option value="all">All Calibers</option>
             <option value="NH35">Seiko NH35 Automatic (21,600 bph)</option>
+            <option value="NH34">Seiko NH34 Automatic GMT</option>
             <option value="VH31">Seiko VH31 Sweeping Quartz (4 bps)</option>
             <option value="VK63">Seiko VK63 Meca-Quartz Chrono</option>
-            <option value="Casio">Casio Quartz Module</option>
-            <option value="ST19">Mechanical Manual-Wind</option>
+            <option value="Ronda">Swiss Ronda 515.24H GMT</option>
+            <option value="Miyota">Japan Miyota Automatic</option>
+            <option value="Seagull">Seagull Mechanical Complication</option>
+            <option value="Casio">Casio Quartz / Tough Solar</option>
           </select>
         </div>
 
@@ -239,9 +261,9 @@ NAV_HEADER_HTML = """
         <div>
           <div style="display: flex; justify-content: space-between; font-family: var(--font-mono); font-size: 0.75rem; color: var(--ctp-subtext0); margin-bottom: 0.35rem; text-transform: uppercase;">
             <span>Max Lug-To-Lug</span>
-            <span id="l2l-slider-display" style="color: var(--gold-primary); font-weight: 700;">49.5 mm</span>
+            <span id="l2l-slider-display" style="color: var(--gold-primary); font-weight: 700;">52.0 mm</span>
           </div>
-          <input type="range" id="l2l-filter-slider" min="38.0" max="50.0" step="0.5" value="49.5" style="width: 100%; accent-color: var(--gold-primary); cursor: pointer; height: 10px;">
+          <input type="range" id="l2l-filter-slider" min="38.0" max="52.0" step="0.5" value="52.0" style="width: 100%; accent-color: var(--gold-primary); cursor: pointer; height: 10px;">
           <div class="vernier-scale"></div>
         </div>
       </div>
@@ -269,7 +291,7 @@ NAV_HEADER_HTML = """
           </button>
 
           <div style="font-family: var(--font-mono); font-size: 0.8rem; color: var(--ctp-subtext1);">
-            Showing <span id="visible-count" style="font-weight: 700; color: #fff;">25</span> of <span id="total-count">25</span> horological picks
+            Showing <span id="visible-count" style="font-weight: 700; color: #fff;">36</span> of <span id="total-count">36</span> horological picks
           </div>
         </div>
       </div>

@@ -2,6 +2,66 @@
 # Aesthetic, modular Care & Workbench panels and clean atelier footer for Watch Radar
 
 CARE_PANELS_HTML = """
+    <!-- COMPLICATIONS FIELD GUIDE (CLICK TO FILTER) -->
+    <div class="chemin-de-fer"></div>
+
+    <section id="complications-guide" style="margin-top: 3rem;">
+      <div style="margin-bottom: 1.5rem;">
+        <div style="display: flex; align-items: center; gap: 0.5rem; font-family: var(--font-mono); font-size: 0.75rem; color: var(--gold-primary); text-transform: uppercase; letter-spacing: 0.06em; font-weight: 700;">
+          <i class="fa-solid fa-gears"></i>
+          <span>Horological Complications Index</span>
+        </div>
+        <h2 style="font-family: var(--font-display); font-size: clamp(1.4rem, 3.2vw, 2rem); font-weight: 700; color: #fff; margin-top: 0.25rem;">
+          What Every Complication Does (And Budget Picks Under 90 EUR)
+        </h2>
+        <p style="color: var(--ctp-subtext0); font-size: 0.92rem; margin-top: 0.25rem; max-width: 760px; line-height: 1.55;">
+          In horology, a complication is any function beyond telling hours, minutes, and seconds. Click any tile below to filter the radar to watches carrying that complication.
+        </p>
+      </div>
+
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 0.9rem;">
+        <button type="button" class="atelier-card complication-guide-btn btn-tactile" data-comp="GMT" style="text-align: left; cursor: pointer; padding: 1rem; border-color: rgba(137, 180, 250, 0.25);">
+          <div style="font-family: var(--font-mono); font-size: 0.75rem; font-weight: 700; color: var(--ctp-blue); text-transform: uppercase; margin-bottom: 0.3rem;"><i class="fa-solid fa-plane-up"></i> GMT / Dual Time</div>
+          <div style="font-size: 0.82rem; color: var(--ctp-subtext1); line-height: 1.45;">Tracks a second 24-hour time zone via a fourth central hand. Ideal for travel and remote teams.</div>
+        </button>
+
+        <button type="button" class="atelier-card complication-guide-btn btn-tactile" data-comp="Chronograph" style="text-align: left; cursor: pointer; padding: 1rem; border-color: rgba(243, 139, 168, 0.25);">
+          <div style="font-family: var(--font-mono); font-size: 0.75rem; font-weight: 700; color: var(--ctp-red); text-transform: uppercase; margin-bottom: 0.3rem;"><i class="fa-solid fa-stopwatch"></i> Chronograph</div>
+          <div style="font-size: 0.82rem; color: var(--ctp-subtext1); line-height: 1.45;">Independent stopwatch with side pushers and sub-registers. Often paired with a tachymeter bezel.</div>
+        </button>
+
+        <button type="button" class="atelier-card complication-guide-btn btn-tactile" data-comp="Power Reserve" style="text-align: left; cursor: pointer; padding: 1rem; border-color: rgba(238, 212, 159, 0.28);">
+          <div style="font-family: var(--font-mono); font-size: 0.75rem; font-weight: 700; color: var(--gold-primary); text-transform: uppercase; margin-bottom: 0.3rem;"><i class="fa-solid fa-battery-three-quarters"></i> Power Reserve</div>
+          <div style="font-size: 0.82rem; color: var(--ctp-subtext1); line-height: 1.45;">Fuel gauge on mechanical dials showing remaining mainspring hours before the watch needs winding.</div>
+        </button>
+
+        <button type="button" class="atelier-card complication-guide-btn btn-tactile" data-comp="Moonphase" style="text-align: left; cursor: pointer; padding: 1rem; border-color: rgba(180, 190, 254, 0.28);">
+          <div style="font-family: var(--font-mono); font-size: 0.75rem; font-weight: 700; color: var(--ctp-lavender); text-transform: uppercase; margin-bottom: 0.3rem;"><i class="fa-solid fa-moon"></i> Moonphase</div>
+          <div style="font-size: 0.82rem; color: var(--ctp-subtext1); line-height: 1.45;">Poetic astronomical disc tracking the 29.5-day waxing and waning lunar cycle through a dial aperture.</div>
+        </button>
+
+        <button type="button" class="atelier-card complication-guide-btn btn-tactile" data-comp="World Time" style="text-align: left; cursor: pointer; padding: 1rem; border-color: rgba(166, 227, 161, 0.25);">
+          <div style="font-family: var(--font-mono); font-size: 0.75rem; font-weight: 700; color: var(--ctp-green); text-transform: uppercase; margin-bottom: 0.3rem;"><i class="fa-solid fa-earth-americas"></i> World Time</div>
+          <div style="font-size: 0.82rem; color: var(--ctp-subtext1); line-height: 1.45;">Instant switching across 29 to 48 global cities, headlined by the Casio Royale live world map.</div>
+        </button>
+
+        <button type="button" class="atelier-card complication-guide-btn btn-tactile" data-comp="Perpetual Calendar" style="text-align: left; cursor: pointer; padding: 1rem; border-color: rgba(116, 199, 236, 0.25);">
+          <div style="font-family: var(--font-mono); font-size: 0.75rem; font-weight: 700; color: var(--ctp-sapphire); text-transform: uppercase; margin-bottom: 0.3rem;"><i class="fa-solid fa-calendar-check"></i> Perpetual Calendar</div>
+          <div style="font-size: 0.82rem; color: var(--ctp-subtext1); line-height: 1.45;">Auto-adjusts for 30-day months and leap years to 2099, paired with atomic radio sync and solar power.</div>
+        </button>
+
+        <button type="button" class="atelier-card complication-guide-btn btn-tactile" data-comp="Open Heart" style="text-align: left; cursor: pointer; padding: 1rem; border-color: rgba(250, 179, 135, 0.25);">
+          <div style="font-family: var(--font-mono); font-size: 0.75rem; font-weight: 700; color: var(--ctp-peach); text-transform: uppercase; margin-bottom: 0.3rem;"><i class="fa-solid fa-heart-pulse"></i> Open Heart</div>
+          <div style="font-size: 0.82rem; color: var(--ctp-subtext1); line-height: 1.45;">Budget cousin of the tourbillon: a dial cutout exposing the beating mechanical balance wheel live.</div>
+        </button>
+
+        <button type="button" class="atelier-card complication-guide-btn btn-tactile" data-comp="Compass" style="text-align: left; cursor: pointer; padding: 1rem; border-color: rgba(148, 226, 213, 0.25);">
+          <div style="font-family: var(--font-mono); font-size: 0.75rem; font-weight: 700; color: var(--ctp-teal); text-transform: uppercase; margin-bottom: 0.3rem;"><i class="fa-solid fa-compass"></i> Twin Sensor Compass</div>
+          <div style="font-size: 0.82rem; color: var(--ctp-subtext1); line-height: 1.45;">Digital bearing compass and ambient thermometer built into a 200 m outdoor adventure instrument.</div>
+        </button>
+      </div>
+    </section>
+
     <!-- HOROLOGIST WORKBENCH & LONGEVITY PANELS -->
     <div class="chemin-de-fer"></div>
 

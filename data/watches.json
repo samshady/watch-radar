@@ -35,7 +35,10 @@
     "buy_url_aliexpress": "https://www.aliexpress.com/wholesale?SearchText=Addiesdive+AD2030+Sand+Wave",
     "buy_url_alt": "https://watchdives.com/products/addiesdive-36mm-quartz-domed-crystal-explore-watch-ad2030",
     "jomw_video_url": "https://www.youtube.com/watch?v=gTOMtEniqvI",
-    "lume_image": "assets/images/addiesdive-ad2030-lume.jpg"
+    "lume_image": "assets/images/addiesdive-ad2030-lume.jpg",
+    "complications": [
+      "Time-Only"
+    ]
   },
   {
     "id": "steeldive-sd1970",
@@ -73,7 +76,11 @@
     "buy_url_aliexpress": "https://www.aliexpress.com/wholesale?SearchText=Steeldive+SD1970+Captain+Willard",
     "buy_url_alt": "https://www.steeldivewatch.net/steeldive-sd1970",
     "jomw_video_url": "https://www.youtube.com/watch?v=FQ56LKtcOxY",
-    "lume_image": "assets/images/steeldive-sd1970-lume.jpg"
+    "lume_image": "assets/images/steeldive-sd1970-lume.jpg",
+    "complications": [
+      "Date",
+      "Dive Bezel"
+    ]
   },
   {
     "id": "steeldive-sd1953",
@@ -111,7 +118,11 @@
     "buy_url_aliexpress": "https://www.aliexpress.com/wholesale?SearchText=Steeldive+SD1953+Submariner+Classic",
     "buy_url_alt": "https://www.steeldivewatch.net/steeldive-sd1953",
     "jomw_video_url": "https://www.youtube.com/watch?v=ueCZPHngzzw",
-    "lume_image": "assets/images/steeldive-sd1953-lume.jpg"
+    "lume_image": "assets/images/steeldive-sd1953-lume.jpg",
+    "complications": [
+      "Date",
+      "Dive Bezel"
+    ]
   },
   {
     "id": "escapement-time-35mm-ks",
@@ -149,7 +160,10 @@
     "buy_url_aliexpress": "https://www.aliexpress.com/wholesale?SearchText=Escapement+Time+35mm+King+Elegance",
     "buy_url_alt": "https://www.amazon.de/s?k=Escapement+Time+35mm+King+Elegance",
     "jomw_video_url": "",
-    "lume_image": "assets/images/escapement-time-35mm-ks-lume.jpg"
+    "lume_image": "assets/images/escapement-time-35mm-ks-lume.jpg",
+    "complications": [
+      "Time-Only"
+    ]
   },
   {
     "id": "berny-t2566m-titanium",
@@ -187,7 +201,10 @@
     "buy_url_aliexpress": "https://www.aliexpress.com/wholesale?SearchText=Berny+T2566M+Titanium+Field",
     "buy_url_alt": "https://www.bernywatch.com/products/berny-men-titanium-field-watch-t2566m",
     "jomw_video_url": "",
-    "lume_image": "assets/images/berny-t2566m-titanium-lume.jpg"
+    "lume_image": "assets/images/berny-t2566m-titanium-lume.jpg",
+    "complications": [
+      "Time-Only"
+    ]
   },
   {
     "id": "militado-ml05-field",
@@ -225,7 +242,10 @@
     "buy_url_aliexpress": "https://www.aliexpress.com/wholesale?SearchText=Militado+ML05+Dirty+Dozen+Homage",
     "buy_url_alt": "https://watchdives.com/products/militado-38mm-sapphire-crystal-field-watch",
     "jomw_video_url": "",
-    "lume_image": "assets/images/militado-ml05-field-lume.jpg"
+    "lume_image": "assets/images/militado-ml05-field-lume.jpg",
+    "complications": [
+      "Time-Only"
+    ]
   },
   {
     "id": "pagani-design-pd1701",
@@ -263,7 +283,13 @@
     "buy_url_aliexpress": "https://www.aliexpress.com/wholesale?SearchText=Pagani+Design+PD-1701+Moonwatch+Homage",
     "buy_url_alt": "https://www.paganidesign.cn/products/pagani-design-pd-1701",
     "jomw_video_url": "https://www.youtube.com/watch?v=IAwwjbyFKQI",
-    "lume_image": "assets/images/pagani-design-pd1701-lume.jpg"
+    "lume_image": "assets/images/pagani-design-pd1701-lume.jpg",
+    "complications": [
+      "Chronograph",
+      "Tachymeter",
+      "Date",
+      "24-Hour Subdial"
+    ]
   },
   {
     "id": "pagani-design-pd1644",
@@ -301,7 +327,13 @@
     "buy_url_aliexpress": "https://www.aliexpress.com/wholesale?SearchText=Pagani+Design+PD-1644+Daytona+Racing",
     "buy_url_alt": "https://www.paganidesign.cn/products/pagani-design-pd-1644",
     "jomw_video_url": "https://www.youtube.com/watch?v=th4CAqjTE9M",
-    "lume_image": "assets/images/pagani-design-pd1644-lume.jpg"
+    "lume_image": "assets/images/pagani-design-pd1644-lume.jpg",
+    "complications": [
+      "Chronograph",
+      "Tachymeter",
+      "Date",
+      "24-Hour Subdial"
+    ]
   },
   {
     "id": "tandorio-36mm-flieger-a",
@@ -339,7 +371,10 @@
     "buy_url_aliexpress": "https://www.aliexpress.com/wholesale?SearchText=Tandorio+36mm+Pilot+Type+A+NH35",
     "buy_url_alt": "https://www.amazon.de/s?k=Tandorio+36mm+Pilot+Type+A+NH35",
     "jomw_video_url": "https://www.youtube.com/watch?v=zXOoP-8md5M",
-    "lume_image": "assets/images/tandorio-36mm-flieger-a-lume.jpg"
+    "lume_image": "assets/images/tandorio-36mm-flieger-a-lume.jpg",
+    "complications": [
+      "Time-Only"
+    ]
   },
   {
     "id": "tandorio-36mm-flieger-b",
@@ -377,7 +412,10 @@
     "buy_url_aliexpress": "https://www.aliexpress.com/wholesale?SearchText=Tandorio+36mm+Flieger+Type+B+Pilot+NH35",
     "buy_url_alt": "https://www.amazon.de/s?k=Tandorio+36mm+Flieger+Type+B+Pilot+NH35",
     "jomw_video_url": "https://www.youtube.com/watch?v=zXOoP-8md5M",
-    "lume_image": "assets/images/tandorio-36mm-flieger-b-lume.jpg"
+    "lume_image": "assets/images/tandorio-36mm-flieger-b-lume.jpg",
+    "complications": [
+      "Time-Only"
+    ]
   },
   {
     "id": "tandorio-37mm-skx013",
@@ -415,7 +453,11 @@
     "buy_url_aliexpress": "https://www.aliexpress.com/wholesale?SearchText=Tandorio+37mm+SKX013+Diver+Homage",
     "buy_url_alt": "https://www.amazon.de/s?k=Tandorio+37mm+SKX013+Diver+Homage",
     "jomw_video_url": "https://www.youtube.com/watch?v=zXOoP-8md5M",
-    "lume_image": "assets/images/tandorio-37mm-skx013-lume.jpg"
+    "lume_image": "assets/images/tandorio-37mm-skx013-lume.jpg",
+    "complications": [
+      "Date",
+      "Dive Bezel"
+    ]
   },
   {
     "id": "sanda-1108-tank",
@@ -453,7 +495,10 @@
     "buy_url_aliexpress": "https://www.aliexpress.com/wholesale?SearchText=Sanda+1108+Tank+Louis+Homage",
     "buy_url_alt": "https://www.amazon.de/s?k=Sanda+1108+Tank+Louis+Homage",
     "jomw_video_url": "",
-    "lume_image": "assets/images/sanda-1108-tank-lume.jpg"
+    "lume_image": "assets/images/sanda-1108-tank-lume.jpg",
+    "complications": [
+      "Time-Only"
+    ]
   },
   {
     "id": "casio-duro-mdv107",
@@ -491,7 +536,11 @@
     "buy_url_aliexpress": "https://www.aliexpress.com/wholesale?SearchText=Casio+Duro+MDV-107+Marlin+Heritage",
     "buy_url_alt": "https://www.amazon.de/dp/B09TV2TZY9",
     "jomw_video_url": "https://www.youtube.com/watch?v=Ia71hpD-aSU",
-    "lume_image": "assets/images/casio-duro-mdv107-lume.jpg"
+    "lume_image": "assets/images/casio-duro-mdv107-lume.jpg",
+    "complications": [
+      "Date",
+      "Dive Bezel"
+    ]
   },
   {
     "id": "casio-a168wa",
@@ -529,7 +578,12 @@
     "buy_url_aliexpress": "https://www.aliexpress.com/wholesale?SearchText=Casio+A168WA+Illuminator+Vintage",
     "buy_url_alt": "https://www.amazon.de/dp/B000LAKYW8",
     "jomw_video_url": "https://www.youtube.com/watch?v=TBFhRmK0lYk",
-    "lume_image": "assets/images/casio-a168wa-lume.jpg"
+    "lume_image": "assets/images/casio-a168wa-lume.jpg",
+    "complications": [
+      "Day-Date",
+      "Chronograph",
+      "Alarm"
+    ]
   },
   {
     "id": "casio-ltp-v007l",
@@ -567,7 +621,10 @@
     "buy_url_aliexpress": "https://www.aliexpress.com/wholesale?SearchText=Casio+LTP-V007L+Mini+Tank",
     "buy_url_alt": "https://www.amazon.de/s?k=Casio+LTP-V007L+Mini+Tank",
     "jomw_video_url": "https://www.youtube.com/watch?v=bzjpN4qrK4Y",
-    "lume_image": "assets/images/casio-ltp-v007l-lume.jpg"
+    "lume_image": "assets/images/casio-ltp-v007l-lume.jpg",
+    "complications": [
+      "Time-Only"
+    ]
   },
   {
     "id": "burei-classic-date",
@@ -605,7 +662,10 @@
     "buy_url_aliexpress": "https://www.aliexpress.com/wholesale?SearchText=Burei+Minimalist+Date+Classic",
     "buy_url_alt": "https://www.amazon.de/s?k=Burei+Minimalist+Date+Classic",
     "jomw_video_url": "",
-    "lume_image": "assets/images/burei-classic-date-lume.jpg"
+    "lume_image": "assets/images/burei-classic-date-lume.jpg",
+    "complications": [
+      "Date"
+    ]
   },
   {
     "id": "merkur-pierre-paulin-sector",
@@ -643,7 +703,10 @@
     "buy_url_aliexpress": "https://www.aliexpress.com/wholesale?SearchText=Pierre+Paulin+Vintage+Sector+Salmon+Dial",
     "buy_url_alt": "https://www.merkurwatch.com/Pierre-Paulin-Sector-Vintage-Hand-Winding-Watch-p1834167.html",
     "jomw_video_url": "https://www.youtube.com/watch?v=mKqetfpyTRA",
-    "lume_image": "assets/images/merkur-pierre-paulin-sector-lume.jpg"
+    "lume_image": "assets/images/merkur-pierre-paulin-sector-lume.jpg",
+    "complications": [
+      "Time-Only"
+    ]
   },
   {
     "id": "sugess-celestial-heritage",
@@ -681,7 +744,11 @@
     "buy_url_aliexpress": "https://www.aliexpress.com/wholesale?SearchText=Sugess+Moonphase+Master+Heritage",
     "buy_url_alt": "https://sugesswatch.com/products/su2528sw",
     "jomw_video_url": "",
-    "lume_image": "assets/images/sugess-celestial-heritage-lume.jpg"
+    "lume_image": "assets/images/sugess-celestial-heritage-lume.jpg",
+    "complications": [
+      "Moonphase",
+      "Date"
+    ]
   },
   {
     "id": "lige-8936-racing-chrono",
@@ -719,7 +786,12 @@
     "buy_url_aliexpress": "https://www.aliexpress.com/wholesale?SearchText=Lige+8936+Phantom+Racing+Chrono",
     "buy_url_alt": "https://www.amazon.de/s?k=Lige+8936+Phantom+Racing+Chrono",
     "jomw_video_url": "",
-    "lume_image": "assets/images/lige-8936-racing-chrono-lume.jpg"
+    "lume_image": "assets/images/lige-8936-racing-chrono-lume.jpg",
+    "complications": [
+      "Chronograph",
+      "Date",
+      "24-Hour Subdial"
+    ]
   },
   {
     "id": "addiesdive-ad2023-explorer",
@@ -757,7 +829,10 @@
     "buy_url_aliexpress": "https://www.aliexpress.com/wholesale?SearchText=Addiesdive+AD2023+Explorer+36",
     "buy_url_alt": "https://watchdives.com/products/addiesdive-36mm-domed-crystal-explore-quartz-watch",
     "jomw_video_url": "",
-    "lume_image": "assets/images/addiesdive-ad2023-explorer-lume.jpg"
+    "lume_image": "assets/images/addiesdive-ad2023-explorer-lume.jpg",
+    "complications": [
+      "Time-Only"
+    ]
   },
   {
     "id": "addiesdive-ad2105-puck-diver",
@@ -795,7 +870,11 @@
     "buy_url_aliexpress": "https://www.aliexpress.com/wholesale?SearchText=Addiesdive+AD2105+Deep+Puck+Diver",
     "buy_url_alt": "https://www.amazon.de/s?k=Addiesdive+AD2105+Deep+Puck+Diver",
     "jomw_video_url": "",
-    "lume_image": "assets/images/addiesdive-ad2105-puck-diver-lume.jpg"
+    "lume_image": "assets/images/addiesdive-ad2105-puck-diver-lume.jpg",
+    "complications": [
+      "Date",
+      "Dive Bezel"
+    ]
   },
   {
     "id": "casio-a168wg-gold",
@@ -833,7 +912,12 @@
     "buy_url_aliexpress": "https://www.aliexpress.com/wholesale?SearchText=Casio+A168WG-9+Gold+Vintage",
     "buy_url_alt": "https://www.amazon.de/s?k=Casio+A168WG-9",
     "jomw_video_url": "https://www.youtube.com/watch?v=Ia71hpD-aSU",
-    "lume_image": "assets/images/casio-a168wg-gold-lume.jpg"
+    "lume_image": "assets/images/casio-a168wg-gold-lume.jpg",
+    "complications": [
+      "Day-Date",
+      "Chronograph",
+      "Alarm"
+    ]
   },
   {
     "id": "casio-a700wm-milanese",
@@ -871,7 +955,12 @@
     "buy_url_aliexpress": "https://www.aliexpress.com/wholesale?SearchText=Casio+A700WM-7A+Milanese+Mesh",
     "buy_url_alt": "https://www.amazon.de/s?k=Casio+A700WM-7A",
     "jomw_video_url": "https://www.youtube.com/watch?v=Ia71hpD-aSU",
-    "lume_image": "assets/images/casio-a700wm-milanese-lume.jpg"
+    "lume_image": "assets/images/casio-a700wm-milanese-lume.jpg",
+    "complications": [
+      "Day-Date",
+      "Chronograph",
+      "Alarm"
+    ]
   },
   {
     "id": "casio-duro-38mm-mdv10",
@@ -909,7 +998,11 @@
     "buy_url_aliexpress": "https://www.aliexpress.com/wholesale?SearchText=Casio+MDV-10+Duro+38mm",
     "buy_url_alt": "https://www.amazon.de/s?k=Casio+MDV-10+38mm",
     "jomw_video_url": "https://www.youtube.com/watch?v=Ia71hpD-aSU",
-    "lume_image": "assets/images/casio-duro-38mm-mdv10-lume.jpg"
+    "lume_image": "assets/images/casio-duro-38mm-mdv10-lume.jpg",
+    "complications": [
+      "Date",
+      "Dive Bezel"
+    ]
   },
   {
     "id": "casio-mrw-200h-sports-diver",
@@ -947,7 +1040,11 @@
     "buy_url_aliexpress": "https://www.aliexpress.com/wholesale?SearchText=Casio+MRW-200H+Sports+Diver",
     "buy_url_alt": "https://www.amazon.de/dp/B004Z0I91I",
     "jomw_video_url": "https://www.youtube.com/watch?v=Ia71hpD-aSU",
-    "lume_image": "assets/images/casio-mrw-200h-sports-diver-lume.jpg"
+    "lume_image": "assets/images/casio-mrw-200h-sports-diver-lume.jpg",
+    "complications": [
+      "Day-Date",
+      "Dive Bezel"
+    ]
   },
   {
     "id": "cadisen-c1032-bambino",
@@ -985,7 +1082,10 @@
     "buy_url_aliexpress": "https://www.aliexpress.com/wholesale?SearchText=Cadisen+C1032+Automatic",
     "buy_url_alt": "https://www.amazon.de/s?k=Cadisen+C1032",
     "jomw_video_url": "https://www.youtube.com/watch?v=NjioyYcbUXg",
-    "lume_image": "assets/images/cadisen-c1032-bambino-lume.jpg"
+    "lume_image": "assets/images/cadisen-c1032-bambino-lume.jpg",
+    "complications": [
+      "Date"
+    ]
   },
   {
     "id": "casio-g-shock-gma-s2100",
@@ -1023,7 +1123,13 @@
     "buy_url_aliexpress": "https://www.aliexpress.com/wholesale?SearchText=Casio+G-Shock+GMA-S2100",
     "buy_url_alt": "https://www.amazon.de/s?k=Casio+GMA-S2100",
     "jomw_video_url": "",
-    "lume_image": "assets/images/casio-g-shock-gma-s2100-lume.jpg"
+    "lume_image": "assets/images/casio-g-shock-gma-s2100-lume.jpg",
+    "complications": [
+      "World Time",
+      "Day-Date",
+      "Chronograph",
+      "Alarm"
+    ]
   },
   {
     "id": "skmei-1816-casioak",
@@ -1061,7 +1167,13 @@
     "buy_url_aliexpress": "https://www.aliexpress.com/wholesale?SearchText=Skmei+1816",
     "buy_url_alt": "https://www.amazon.de/s?k=Skmei+1816",
     "jomw_video_url": "",
-    "lume_image": "assets/images/skmei-1816-casioak-lume.jpg"
+    "lume_image": "assets/images/skmei-1816-casioak-lume.jpg",
+    "complications": [
+      "World Time",
+      "Day-Date",
+      "Chronograph",
+      "Alarm"
+    ]
   },
   {
     "id": "casio-g-shock-dw-5600e",
@@ -1099,6 +1211,311 @@
     "buy_url_aliexpress": "https://www.aliexpress.com/wholesale?SearchText=Casio+G-Shock+DW-5600E",
     "buy_url_alt": "https://www.amazon.de/dp/B000GAYQKY",
     "jomw_video_url": "",
-    "lume_image": "assets/images/casio-g-shock-dw-5600e-lume.jpg"
+    "lume_image": "assets/images/casio-g-shock-dw-5600e-lume.jpg",
+    "complications": [
+      "Day-Date",
+      "Chronograph",
+      "Alarm"
+    ]
+  },
+  {
+    "id": "addiesdive-ad2548-gmt",
+    "brand": "Addiesdive",
+    "model": "AD2548 Explorer GMT 38mm",
+    "archetype": "GMT / Travel Tool",
+    "complications": [
+      "GMT",
+      "Date"
+    ],
+    "movement": "Swiss Ronda 515.24H Quartz GMT",
+    "case_diameter_mm": 38.0,
+    "lug_to_lug_mm": 46.7,
+    "thickness_mm": 12.1,
+    "lug_width_mm": 20.0,
+    "crystal": "Synthetic sapphire with inner AR coating",
+    "bezel": "Fixed brushed 316L stainless steel 24-hour bezel",
+    "water_resistance_m": 200,
+    "endlinks": "Solid 316L stainless steel oyster bracelet",
+    "clasp": "Milled folding safety clasp with micro-adjust holes",
+    "lume": "Swiss BGW9 Super-LumiNova blue glow on indices and hands",
+    "street_price_eur": 75.0,
+    "choice_price_eur": 66.0,
+    "singles_day_price_eur": 59.0,
+    "wrist_fit_tier": "Great (< 47.0 mm L2L)",
+    "wrist_notes": "Compact 38 mm Explorer II style profile with 46.7 mm lug-to-lug wears effortlessly on 15.5 cm to 18 cm wrists.",
+    "pros": [
+      "Swiss Ronda 515.24H caller GMT with independent 24-hour hand and 45-month battery",
+      "Rare sub-75 euro combo of sapphire crystal, 200 m water resistance, and BGW9 blue lume",
+      "Textured teal ice dial with crisp orange GMT pointer hand"
+    ],
+    "cons": [
+      "Fixed 24-hour steel bezel tracks two time zones rather than three",
+      "Caller GMT jumps the 24-hour hand instead of the local 12-hour hand"
+    ],
+    "jomw_quote": "Swiss quartz GMT, sapphire, 200m water resistance, and BGW9 lume in a 38mm case for under seventy quid. Grab and go travel perfection.",
+    "jomw_spec_score": 9.3,
+    "image": "assets/images/addiesdive-ad2548-gmt.jpg",
+    "buy_url_aliexpress": "https://www.aliexpress.com/wholesale?SearchText=Addiesdive+AD2548+GMT",
+    "buy_url_alt": "https://www.addiesdivewatches.com/search?q=AD2548",
+    "jomw_video_url": "https://www.youtube.com/results?search_query=Addiesdive+AD2548+GMT+review",
+    "lume_image": "assets/images/addiesdive-ad2548-gmt-lume.jpg"
+  },
+  {
+    "id": "pagani-design-pd1662-gmt",
+    "brand": "Pagani Design",
+    "model": "PD-1662 NH34 Mechanical GMT",
+    "archetype": "GMT / Travel Automatic",
+    "complications": [
+      "GMT",
+      "Date"
+    ],
+    "movement": "Seiko TMI NH34A Automatic GMT (21,600 bph)",
+    "case_diameter_mm": 40.0,
+    "lug_to_lug_mm": 48.0,
+    "thickness_mm": 12.8,
+    "lug_width_mm": 20.0,
+    "crystal": "Flat sapphire crystal with AR and date cyclops",
+    "bezel": "Two-tone ceramic 24-hour rotating bezel",
+    "water_resistance_m": 100,
+    "endlinks": "Solid 316L stainless steel oyster or jubilee bracelet",
+    "clasp": "Milled folding clasp with comfort extension link",
+    "lume": "Blue luminous paint on hands and applied circular indices",
+    "street_price_eur": 88.0,
+    "choice_price_eur": 78.0,
+    "singles_day_price_eur": 70.0,
+    "wrist_fit_tier": "Moderate (47.0 to 48.5 mm L2L)",
+    "wrist_notes": "Classic 40 mm diameter and 48 mm lug span. Fits 16 cm wrists cleanly; jubilee bracelet drapes tighter than oyster.",
+    "pros": [
+      "Cheapest widely trusted way into a genuine Seiko NH34 automatic mechanical GMT",
+      "Scratch-proof ceramic two-tone 24-hour bezel and flat sapphire crystal",
+      "Always pick the Seiko NH34A version over the cheaper Pearl DG5833A movement"
+    ],
+    "cons": [
+      "Unidirectional 120-click bezel rather than traditional bidirectional 24-click GMT action",
+      "Lume longevity is modest compared to Addiesdive or Steeldive divers"
+    ],
+    "jomw_quote": "Seiko NH34 mechanical GMT, ceramic bezel, and sapphire crystal under eighty euros on sale. Just skip the Pearl movement and buy the Seiko.",
+    "jomw_spec_score": 9.1,
+    "image": "assets/images/pagani-design-pd1662-gmt.jpg",
+    "buy_url_aliexpress": "https://www.aliexpress.com/wholesale?SearchText=Pagani+Design+PD-1662+NH34+GMT",
+    "buy_url_alt": "https://paganidesign.com/search?q=PD-1662",
+    "jomw_video_url": "https://www.youtube.com/results?search_query=Pagani+Design+PD-1662+NH34+review",
+    "lume_image": "assets/images/pagani-design-pd1662-gmt-lume.jpg"
+  },
+  {
+    "id": "seakoss-st1780-power-reserve",
+    "brand": "Seakoss",
+    "model": "1963 ST1780 Power Reserve",
+    "archetype": "Dress / Complication",
+    "complications": [
+      "Power Reserve",
+      "Pointer Date",
+      "Small Seconds"
+    ],
+    "movement": "Seagull ST1780 Automatic (28 jewels, 21,600 bph)",
+    "case_diameter_mm": 40.0,
+    "lug_to_lug_mm": 48.0,
+    "thickness_mm": 12.0,
+    "lug_width_mm": 20.0,
+    "crystal": "Synthetic sapphire crystal",
+    "bezel": "Fixed polished 316L stainless steel bezel",
+    "water_resistance_m": 50,
+    "endlinks": "Quick-release stitched leather strap",
+    "clasp": "Polished 316L stainless steel pin buckle",
+    "lume": "Non-lumed vintage cream dial with heat-blued style hands",
+    "street_price_eur": 89.0,
+    "choice_price_eur": 82.0,
+    "singles_day_price_eur": 74.0,
+    "wrist_fit_tier": "Moderate (47.0 to 48.5 mm L2L)",
+    "wrist_notes": "40 mm diameter and 12 mm slimness make it far more wearable than chunky 44 mm ST25 power reserve homages.",
+    "pros": [
+      "True mechanical 40-hour power reserve gauge at 10 o'clock plus pointer date and small seconds",
+      "Genuine sapphire crystal and refined Seagull ST1780 automatic caliber under 90 euros on sale",
+      "Classic 1963 cream dial with blued hands and gold applied numerals"
+    ],
+    "cons": [
+      "Unidirectional automatic rotor can spin audibly during quick wrist flicks",
+      "Stock leather strap starts stiff and benefits from a soft suede upgrade"
+    ],
+    "jomw_quote": "A real mechanical power reserve indicator, pointer date, small seconds, and sapphire glass for eighty quid. Pure horological theatre.",
+    "jomw_spec_score": 9.0,
+    "image": "assets/images/seakoss-st1780-power-reserve.jpg",
+    "buy_url_aliexpress": "https://www.aliexpress.com/wholesale?SearchText=Seakoss+ST1780+Power+Reserve",
+    "buy_url_alt": "https://www.amazon.de/s?k=Seakoss+ST1780+Power+Reserve",
+    "jomw_video_url": "https://www.youtube.com/results?search_query=Seagull+ST1780+power+reserve+watch+review",
+    "lume_image": "assets/images/seakoss-st1780-power-reserve-lume.jpg"
+  },
+  {
+    "id": "casio-ae1200wh-royale",
+    "brand": "Casio",
+    "model": "AE-1200WH Casio Royale World Time",
+    "archetype": "Digital / World Time",
+    "complications": [
+      "World Time",
+      "Day-Date",
+      "Chronograph",
+      "Alarm"
+    ],
+    "movement": "Casio Digital Module 3299 (10-Year Battery)",
+    "case_diameter_mm": 42.1,
+    "lug_to_lug_mm": 45.0,
+    "thickness_mm": 12.5,
+    "lug_width_mm": 18.0,
+    "crystal": "Hardened acrylic resin crystal",
+    "bezel": "Fixed matte black resin octagon case",
+    "water_resistance_m": 100,
+    "endlinks": "Molded black resin strap (18 mm lugs)",
+    "clasp": "Casio resin tang buckle",
+    "lume": "Dual amber LED backlight with selectable afterglow",
+    "street_price_eur": 32.0,
+    "choice_price_eur": 28.0,
+    "singles_day_price_eur": 24.0,
+    "wrist_fit_tier": "Exceptional (< 46.5 mm L2L)",
+    "wrist_notes": "Despite its 42.1 mm width, the compact 45.0 mm lug-to-lug and 39 g featherweight body sit neatly on small wrists.",
+    "pros": [
+      "Live world map highlights your active time zone across 48 cities with 4 instant-swap travel slots",
+      "100 m water resistance, 10-year CR2025 battery, 5 alarms, and persistent home-time LC analog dial",
+      "Massive modding ecosystem with Vario leather straps and aftermarket steel sapphire cases"
+    ],
+    "cons": [
+      "Acrylic glass picks up scuffs easily, though PolyWatch restores clarity in minutes",
+      "Upper-left analog LCD subdial is tiny and decorative rather than quick-read"
+    ],
+    "jomw_quote": "Thirty euros for a live world map, four quick-swap time zones, 100m water resistance, and a ten-year battery. Absolute legend.",
+    "jomw_spec_score": 9.6,
+    "image": "assets/images/casio-ae1200wh-royale.jpg",
+    "buy_url_aliexpress": "https://www.aliexpress.com/wholesale?SearchText=Casio+AE-1200WH+World+Time",
+    "buy_url_alt": "https://www.amazon.de/s?k=Casio+AE-1200WH-1AVEF",
+    "jomw_video_url": "https://www.youtube.com/results?search_query=Just+One+More+Watch+Casio+AE1200+Royale",
+    "lume_image": "assets/images/casio-ae1200wh-royale-lume.jpg"
+  },
+  {
+    "id": "casio-waveceptor-wvam630d",
+    "brand": "Casio",
+    "model": "Wave Ceptor WVA-M630D Atomic Solar",
+    "archetype": "GADA / Perpetual Atomic",
+    "complications": [
+      "Perpetual Calendar",
+      "Atomic Solar",
+      "World Time",
+      "Alarm"
+    ],
+    "movement": "Casio Module 5161 Tough Solar Multi-Band 6",
+    "case_diameter_mm": 42.1,
+    "lug_to_lug_mm": 45.1,
+    "thickness_mm": 11.0,
+    "lug_width_mm": 20.0,
+    "crystal": "Domed resin crystal",
+    "bezel": "Brushed stainless steel bezel over resin core",
+    "water_resistance_m": 50,
+    "endlinks": "Folded stainless steel bracelet (standard 20 mm lugs)",
+    "clasp": "Tool-free sliding micro-adjust folding clasp",
+    "lume": "Casio Neobrite green hands plus amber LED light for LCD",
+    "street_price_eur": 85.0,
+    "choice_price_eur": 78.0,
+    "singles_day_price_eur": 72.0,
+    "wrist_fit_tier": "Exceptional (< 46.5 mm L2L)",
+    "wrist_notes": "Short 45.1 mm lug-to-lug and slim 11.0 mm case hide a powerhouse of solar and atomic radio tech on compact wrists.",
+    "pros": [
+      "True perpetual calendar programmed to 2099 synced nightly via Multi-Band 6 atomic radio towers",
+      "Tough Solar charging eliminates battery swaps for a decade or more",
+      "Clean analog dress-casual dial conceals world time, 5 alarms, and stopwatch in the 6 o'clock LCD"
+    ],
+    "cons": [
+      "Domed resin crystal scratches faster than mineral or sapphire glass",
+      "Folded-link bracelet feels rattly, though standard 20 mm lugs accept any leather strap"
+    ],
+    "jomw_quote": "Solar powered, atomic radio synced, perpetual calendar to 2099, and 45mm lug-to-lug for eighty-five euros. Set it once and forget it forever.",
+    "jomw_spec_score": 9.4,
+    "image": "assets/images/casio-waveceptor-wvam630d.jpg",
+    "buy_url_aliexpress": "https://www.aliexpress.com/wholesale?SearchText=Casio+WVA-M630D+Wave+Ceptor",
+    "buy_url_alt": "https://www.amazon.de/s?k=Casio+WVA-M630D",
+    "jomw_video_url": "https://www.youtube.com/results?search_query=Casio+WVA-M630D+Wave+Ceptor+review",
+    "lume_image": "assets/images/casio-waveceptor-wvam630d-lume.jpg"
+  },
+  {
+    "id": "cadisen-c8187-open-heart",
+    "brand": "Cadisen",
+    "model": "C8187 Miyota 82S0 Open Heart",
+    "archetype": "Dress / Open Heart",
+    "complications": [
+      "Open Heart"
+    ],
+    "movement": "Japan Miyota 82S0 Automatic (21 jewels, 21,600 bph)",
+    "case_diameter_mm": 41.5,
+    "lug_to_lug_mm": 48.0,
+    "thickness_mm": 12.0,
+    "lug_width_mm": 20.0,
+    "crystal": "Synthetic sapphire crystal with exhibition caseback",
+    "bezel": "Fixed polished stainless steel dress bezel",
+    "water_resistance_m": 50,
+    "endlinks": "Embossed crocodile-grain leather strap",
+    "clasp": "Signed stainless steel tang buckle",
+    "lume": "Non-lumed dress hands with exposed beating balance wheel",
+    "street_price_eur": 79.0,
+    "choice_price_eur": 69.0,
+    "singles_day_price_eur": 62.0,
+    "wrist_fit_tier": "Moderate (47.0 to 48.5 mm L2L)",
+    "wrist_notes": "41.5 mm dress case carries bold wrist presence; best suited for 16 cm wrists and larger.",
+    "pros": [
+      "Genuine Japanese Miyota 82S0 open-heart automatic puts the oscillating balance wheel center stage",
+      "Sapphire front crystal plus display caseback under 70 euros during AliExpress Choice sales",
+      "Textured meteorite-pattern dial adds dramatic depth around the 6 o'clock escapement window"
+    ],
+    "cons": [
+      "Unidirectional Miyota 8200 rotor produces noticeable free-spinning whir on the wrist",
+      "Stock faux-croc leather strap is stiff and worth swapping for supple calfskin"
+    ],
+    "jomw_quote": "Want tourbillon-style dial theatre without selling a kidney? A Japanese Miyota 82S0 open heart with sapphire glass under seventy euros delivers.",
+    "jomw_spec_score": 8.8,
+    "image": "assets/images/cadisen-c8187-open-heart.jpg",
+    "buy_url_aliexpress": "https://www.aliexpress.com/wholesale?SearchText=Cadisen+C8187+Miyota+82S0",
+    "buy_url_alt": "https://www.cadisenwatch.com/cadisen-c8187",
+    "jomw_video_url": "https://www.youtube.com/results?search_query=Cadisen+C8187+open+heart+review",
+    "lume_image": "assets/images/cadisen-c8187-open-heart-lume.jpg"
+  },
+  {
+    "id": "casio-sgw100-compass",
+    "brand": "Casio",
+    "model": "SGW-100 Twin Sensor Compass",
+    "archetype": "Digital / Outdoor Sensor",
+    "complications": [
+      "Compass",
+      "Thermometer",
+      "World Time",
+      "Alarm"
+    ],
+    "movement": "Casio Module 3157 Twin Sensor Quartz",
+    "case_diameter_mm": 47.6,
+    "lug_to_lug_mm": 51.5,
+    "thickness_mm": 13.2,
+    "lug_width_mm": 18.0,
+    "crystal": "Hardened mineral glass crystal",
+    "bezel": "Fixed aluminum directional compass ring",
+    "water_resistance_m": 200,
+    "endlinks": "Integrated rugged black resin outdoor strap",
+    "clasp": "Stainless steel pin buckle",
+    "lume": "Full ElectroLuminescent (EL) cyan-green backlight with afterglow",
+    "street_price_eur": 58.0,
+    "choice_price_eur": 52.0,
+    "singles_day_price_eur": 46.0,
+    "wrist_fit_tier": "Borderline / Large (> 48.5 mm L2L)",
+    "wrist_notes": "Purpose-built 47.6 mm outdoor instrument. Lightweight 55 g resin keeps it comfortable on trail hikes despite its 51.5 mm lug span.",
+    "pros": [
+      "Real Pro Trek Twin Sensor hardware: 1-degree digital compass plus ambient thermometer",
+      "True 200 m water resistance, mineral glass crystal, and crisp EL backlight under 60 euros",
+      "Low-temperature resistant down to -10 C with world time and 5 daily alarms"
+    ],
+    "cons": [
+      "Large 51.5 mm lug-to-lug footprint is strictly a hiking and outdoor tool watch",
+      "Thermometer requires removing the watch for 15 minutes to avoid wrist body-heat bias"
+    ],
+    "jomw_quote": "Pro Trek compass and thermometer tech with 200m water resistance and mineral glass for fifty-eight euros. Unbeatable trail beater.",
+    "jomw_spec_score": 9.2,
+    "image": "assets/images/casio-sgw100-compass.jpg",
+    "buy_url_aliexpress": "https://www.aliexpress.com/wholesale?SearchText=Casio+SGW-100+Compass",
+    "buy_url_alt": "https://www.amazon.de/s?k=Casio+SGW-100-1VEF",
+    "jomw_video_url": "https://www.youtube.com/results?search_query=Casio+SGW-100+review",
+    "lume_image": "assets/images/casio-sgw100-compass-lume.jpg"
   }
 ]

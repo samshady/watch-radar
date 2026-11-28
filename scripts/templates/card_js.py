@@ -8,6 +8,7 @@ CARD_JS = """
     // DOM Elements
     const searchInput = document.getElementById('search-input');
     const archetypeFilter = document.getElementById('archetype-filter');
+    const complicationFilter = document.getElementById('complication-filter');
     const movementFilter = document.getElementById('movement-filter');
     const l2lSlider = document.getElementById('l2l-filter-slider');
     const l2lSliderDisplay = document.getElementById('l2l-slider-display');
@@ -181,7 +182,24 @@ CARD_JS = """
 
     searchInput.addEventListener('input', renderWatches);
     archetypeFilter.addEventListener('change', renderWatches);
+    if (complicationFilter) complicationFilter.addEventListener('change', renderWatches);
     movementFilter.addEventListener('change', renderWatches);
+
+    // Clickable tiles in Complications Field Guide
+    document.querySelectorAll('.complication-guide-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const comp = btn.dataset.comp;
+        if (complicationFilter && comp) {
+          complicationFilter.value = comp;
+          archetypeFilter.value = 'all';
+          movementFilter.value = 'all';
+          searchInput.value = '';
+          renderWatches();
+          const grid = document.getElementById('watch-grid');
+          if (grid) grid.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      });
+    });
 
     priceTabs.forEach(btn => {
       btn.addEventListener('click', () => {
@@ -269,6 +287,7 @@ CARD_JS = """
     function renderWatches() {
       const query = searchInput.value.toLowerCase().trim();
       const archetype = archetypeFilter.value;
+      const complication = complicationFilter ? complicationFilter.value : 'all';
       const movement = movementFilter.value;
       const maxL2L = parseFloat(l2lSlider.value);
 
@@ -280,9 +299,16 @@ CARD_JS = """
           const isDiverMatch = (archLower === 'diver' || archLower === 'dive') && wArchLower.includes('dive');
           if (!wArchLower.includes(archLower) && !isDiverMatch) return false;
         }
-        if (movement !== 'all' && !w.movement.includes(movement)) return false;
+        if (complication !== 'all') {
+          const compLower = complication.toLowerCase();
+          const comps = (w.complications || []).map(c => c.toLowerCase());
+          const matchComp = comps.some(c => c.includes(compLower));
+          if (!matchComp) return false;
+        }
+        if (movement !== 'all' && !w.movement.toLowerCase().includes(movement.toLowerCase())) return false;
         if (query) {
-          const haystack = `${w.brand} ${w.model} ${w.archetype} ${w.movement} ${w.crystal} ${w.wrist_notes}`.toLowerCase();
+          const compsStr = (w.complications || []).join(' ');
+          const haystack = `${w.brand} ${w.model} ${w.archetype} ${compsStr} ${w.movement} ${w.crystal} ${w.wrist_notes}`.toLowerCase();
           if (!haystack.includes(query)) return false;
         }
         return true;
@@ -341,6 +367,12 @@ CARD_JS = """
         } else if (w.buy_url_alt.includes('merkur')) {
           altStoreName = 'Merkur Direct';
           altStoreIcon = 'fa-solid fa-clock';
+        } else if (w.buy_url_alt.includes('addiesdivewatches')) {
+          altStoreName = 'Addiesdive Direct';
+          altStoreIcon = 'fa-solid fa-anchor';
+        } else if (w.buy_url_alt.includes('cadisenwatch')) {
+          altStoreName = 'Cadisen Direct';
+          altStoreIcon = 'fa-solid fa-gem';
         }
 
         // Dynamic wrist fit evaluation
@@ -409,11 +441,22 @@ CARD_JS = """
                 </span>
               </div>
 
-              <!-- Title & Model -->
+              <!-- Title & Model + Complication Pills -->
               <div style="margin-bottom: 0.85rem;">
                 <h3 style="font-family: var(--font-display); font-size: 1.25rem; font-weight: 700; color: #fff; line-height: 1.25;">
                   ${w.model}
                 </h3>
+                ${(w.complications && w.complications.length) ? `
+                  <div style="display: flex; flex-wrap: wrap; gap: 0.35rem; margin-top: 0.45rem;">
+                    ${w.complications.map(c => {
+                      const isSpecial = ['GMT', 'Power Reserve', 'Moonphase', 'World Time', 'Perpetual Calendar', 'Open Heart', 'Compass', 'Chronograph'].includes(c);
+                      const pillStyle = isSpecial
+                        ? 'background: rgba(238, 212, 159, 0.12); color: var(--gold-primary); border: 1px solid rgba(238, 212, 159, 0.32);'
+                        : 'background: var(--ctp-crust); color: var(--ctp-subtext1); border: 1px solid var(--ctp-surface1);';
+                      return `<span style="${pillStyle} font-family: var(--font-mono); font-size: 0.72rem; font-weight: 600; padding: 0.18rem 0.5rem; border-radius: 999px; display: inline-flex; align-items: center; gap: 0.25rem;">${c}</span>`;
+                    }).join('')}
+                  </div>
+                ` : ''}
               </div>
 
               <!-- Caliper Specs Matrix -->
