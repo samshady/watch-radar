@@ -51,6 +51,20 @@ def main():
             shutil.rmtree(assets_dst)
         shutil.copytree(assets_src, assets_dst)
 
+    headers_content = """/*
+  X-Robots-Tag: noindex, nofollow
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: no-referrer
+  Permissions-Policy: interest-cohort=(), camera=(), microphone=(), geolocation=()
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src 'self' data: https://fonts.gstatic.com https://cdnjs.cloudflare.com; img-src 'self' data: https:; frame-ancestors 'none'; base-uri 'self'; form-action 'self'
+"""
+    with open(os.path.join(DIST_DIR, "_headers"), "w", encoding="utf-8") as f:
+        f.write(headers_content)
+
+    with open(os.path.join(DIST_DIR, "robots.txt"), "w", encoding="utf-8") as f:
+        f.write("User-agent: *\nDisallow: /\n")
+
     print(f"SUCCESS: Built {len(watches)} watches into {DIST_HTML} and {ROOT_HTML}")
 
 if __name__ == "__main__":
